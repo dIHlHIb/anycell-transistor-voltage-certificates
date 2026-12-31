@@ -1,0 +1,85 @@
+Positive control accepted: tightened 1 uV within 8.44 uV slack
+1 tighten launch by 1 uV => REFUSED entry face 0: -1 scaled units slack
+2 tighten first flow by 1 uV => REFUSED drift at 0 ps y face 1: -0.5264798 scaled units slack
+3 postpone selector => REFUSED drift at 4 ps y face 1: -1044.15822 scaled units slack
+4 empty interval => REFUSED empty interval at 1 ps: -976071 scaled units slack
+5 omit face => REFUSED wrong face count
+6 omit last slab => REFUSED time coverage mismatch
+7 extra breakpoint => REFUSED time coverage mismatch
+8 boolean as number => REFUSED levels must be bounded integer microvolts
+9 sub-grid endpoint => REFUSED levels must be bounded integer microvolts
+10 duplicate JSON key => REFUSED duplicate key levels
+11 NaN endpoint => REFUSED nonfinite number NaN
+12 trust me flag => REFUSED unknown certificate field: ['trusted']
+13 tampered label => REFUSED wrong verdict or unsupported existence law
+14 wrong deck digest => REFUSED SPICE or claim digest mismatch
+15 reset memory by narrowing box => REFUSED tail transfer face 1: -1 scaled units slack
+16 omit infinite tail => REFUSED time coverage mismatch
+17 move stationary face inward => REFUSED drift at 5 ps qb face 2: -14181.3969 scaled units slack
+18 replace infinite tail with finite launch => REFUSED drift at 5 ps q face 0: -723.046491 scaled units slack
+19 lost witness temperature => REFUSED missing witness parameter: {'T'}
+20 out of range witness => REFUSED illegal witness T
+21 witness at wrong time => REFUSED witness outside observation
+22 wrong witness predicate => REFUSED probe 1 ['x'] at 72 ps: -199.775 mV slack
+23 foreign witness predicate => REFUSED bad witness probe
+24 witness as proof => REFUSED unknown certificate field: ['index', 'point', 'time']
+25 false violation at easier target => REFUSED probe 0 ['y'] at 72 ps: -195.653 mV slack
+26 overclaim by 54 mV => REFUSED probe 0 ['y'] at 65 ps: -54.072265 mV slack
+27 reverse storage order => REFUSED probe 0 ['qb', 'q'] at 0 ps: -1752.734 mV slack
+28 ignore larger disturbance => REFUSED drift at 0 ps y face 0: -2795.29449 scaled units slack
+29 stale deck with new capacitance => REFUSED SPICE or claim digest mismatch
+30 rebound missing switch drive => REFUSED drift at 4 ps y face 1: -5231.76698 scaled units slack
+31 rebound current reversal => REFUSED drift at 1 ps a face 1: -6546.77396 scaled units slack
+32 unsupported legacy size => REFUSED legacy geometry, rail or temperature
+33 net Cy y 0 5f -> Cy y 0 -5f => REFUSED nonpositive cy
+34 net Cy y 0 5f -> Cy y z 5f => REFUSED need grounded shunt at each state
+35 net Cy y 0 5f -> Cy y s 5f => REFUSED capacitors require ground or state terminals
+36 net Vdd v 0 -> Vdd v z => REFUSED non-grounded or duplicate voltage driver vdd
+37 net Vdd v 0 -> Vx v 0 1 Vdd v 0 => REFUSED non-grounded or duplicate voltage driver vdd
+38 net Vs s -> VDD s => REFUSED duplicate element vdd
+39 net 4p 4p -> 0 4p => REFUSED invalid PULSE timing
+40 net 95p 200p -> 95p 30p => REFUSED invalid PULSE timing
+41 net 95p 200p -> 95p => REFUSED PULSE needs seven arguments
+42 net 1.6u -> 1.6um => REFUSED bad number, suffix or parameter 1.6um
+43 net X1 v s -> X1 v => REFUSED arity, empty or recursive instance x1
+44 net X1 v s sb y v tg -> X1 v s sb y v wrong => REFUSED unknown subcircuit x1
+45 net .ends tg -> .ends foo => REFUSED mismatched .ends
+46 net .ends tg -> Xself d a b y h tg .ends tg => REFUSED arity, empty or recursive instance x0.xself
+47 net 0 n w -> 0 bsim w => REFUSED unknown model bsim
+48 net w=800n -> w=800n w=1u => REFUSED duplicate assignment w
+49 net l=100n -> l=0 => REFUSED positive W and L required
+50 net l=100n -> mult=4 => REFUSED unknown geometry: ['mult']
+51 net .end -> .include unknown .end => REFUSED invalid identifier .include
+52 net .end -> .end Rbad y 0 10 => REFUSED input after .end
+53 net .end ->  => REFUSED missing .end
+54 net 4p .75 -> 0 .75 => REFUSED PWL must start at 0 and increase strictly in time
+55 net {wn} -> {bad} => REFUSED bad number, suffix or parameter {bad}
+56 net wn=3u -> wn=3u wn=2u => REFUSED duplicate assignment wn
+57 net 10k -> 0 => REFUSED nonpositive rload
+58 net v v p -> v qb p => REFUSED mpq needs DC bulk
+59 claim "step": 0 => REFUSED zero step
+60 claim [6, 6] => REFUSED invalid phase end or too many steps
+61 claim [6, 64] => REFUSED observation outside phases
+62 claim ["inf", 90] => REFUSED infinite phase must be last
+63 claim [70, 0] => REFUSED reversed interval [Fraction(70, 1), Fraction(0, 1)]
+64 claim "window": -1 => REFUSED invalid disturbance budget
+65 claim "budget_ignored" => REFUSED unknown claim field: ['budget_ignored']
+66 claim "typo" => REFUSED unknown capacitor: ['typo']
+67 claim "equal" => REFUSED bad predicate
+68 claim "above", "v" => REFUSED bad probe
+69 claim "vs" => REFUSED supply range needs DC
+70 claim "absent": => REFUSED unknown mismatch: ['absent']
+71 net * spare\x0cCy2 y 0 5f\nCy y 0 5f => REFUSED control character in deck (LF or CRLF lines, tabs and printable ASCII only)
+72 net * spare\rCy2 y 0 5f\nCy y 0 5f => REFUSED control character in deck (LF or CRLF lines, tabs and printable ASCII only)
+73 net * spare\x1eCy2 y 0 5f\nCy y 0 5f => REFUSED control character in deck (LF or CRLF lines, tabs and printable ASCII only)
+74 net *# alter cy = 1f\nCy y 0 5f => REFUSED comment that ngspice would execute (*# or *ng_script)
+75 net Cy y gnd 5f => REFUSED gnd is ground in SPICE but not here, write 0 or rename
+76 net .param 5f=9f\nCy y 0 {5f} => REFUSED parameter name must start with a letter: 5f
+77 net .param temper=5f\nCy y 0 {temper} => REFUSED temper is a live variable in ngspice, rename
+78 net .param time=5f\nCy y 0 {time} => REFUSED time is a live variable in ngspice, rename
+79 net .param hertz=5f\nCy y 0 {hertz} => REFUSED hertz is a live variable in ngspice, rename
+80 net Mn z y 0 v n => REFUSED mn at 0 ps: bulk junction to 0 may be 1030 mV forward, outside every law here
+81 net Mp z y v 0 p => REFUSED mp at 0 ps: bulk junction to z may be 1025 mV forward, outside every law here
+82 loads given in farads => REFUSED load range of cy is over 1000 times off the deck value (loads are in fF)
+83 budget given in coulombs => REFUSED positive budget below a tenth of an electron (budgets are in fC)
+All 83 rejected with expected diagnostic

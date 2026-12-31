@@ -1,0 +1,3 @@
+{"law":"alpha","supply":{"vdd":[0.98,1.02]},"temperature":[25,45],"mismatch":{"m1":[-0.005,0.005]},"loads":{"cd":[4.5,5.5]},
+ "initial":{"g":[0.44,0.46],"d":[0.9,1.0]},"window":10,"budget":{"g":0,"d":0.01},"phases":[5,200],"step":1,
+ "claims":[["above","d",0.1,0,200],["below","d",0.85,150,200]]}

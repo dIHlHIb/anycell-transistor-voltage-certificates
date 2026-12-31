@@ -1,0 +1,13 @@
+{
+  "law": "alpha",
+  "supply": {"vdd": [0.97, 1.03]},
+  "temperature": [0, 70],
+  "mismatch": {"*": [-0.015, 0.015], "maq": [-0.02, 0.02]},
+  "loads": {"cq": [3.6, 4.4], "cb": [3.6, 4.4]},
+  "initial": {"q": [0.95, 1.02], "qb": [0, 0.04]},
+  "window": 10,
+  "budget": {"q": 0.02, "qb": 0.02},
+  "phases": [5, "inf"],
+  "step": 1,
+  "claims": [["above", "q", 0.75, 0, "inf"], ["below", "qb", 0.2, 0, "inf"]]
+}
